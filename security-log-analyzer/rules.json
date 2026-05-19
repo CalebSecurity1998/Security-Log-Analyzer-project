@@ -1,0 +1,30 @@
+{
+  "failed_login_keywords": [
+    "failed login",
+    "401",
+    "permission denied"
+  ],
+  "critical_keywords": [
+    "unauthorized access",
+    "/etc/shadow",
+    "/etc/passwd"
+  ],
+  "web_attack_patterns": [
+    "../",
+    "passwd",
+    "' OR '1'='1",
+    "union select",
+    "<script>",
+    "wp-admin"
+  ],
+  "brute_force_threshold": 5,
+  "suspicious_status_codes": [
+    "401",
+    "403",
+    "404"
+  ],
+  "known_bad_ips": [
+    "203.0.113.50",
+    "198.51.100.77"
+  ]
+}
